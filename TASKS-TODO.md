@@ -1,4 +1,3 @@
-1. Create the entities / beans for the project - https://github.com/saulhidalgoaular/saulpos/wiki/Entities  <br />
-2. Create some login window using the library FormFX<br />
-3. Create menus from database.
-4. Creating a CRUD for the profile and users using the crud library we did.
+1. Create some login window using the library FormFX<br />
+2. Create menus from database.
+3. Creating a CRUD for the profile and users using the crud library we did.
