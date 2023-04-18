@@ -1,5 +1,5 @@
-0. Completing/fixing the entities.
-1. Completing the login window using the library FormFX<br />
-2. Create menus from database.
-   2.a -> develop handling actions, separate opening a crud window from other actions
-3. Creating a CRUD for the profile and users using the crud library we did.
+1. Add autolocking feature after a timespan of inactivity
+2. Create - Close day - menu and functionality (needs a process description) -> check documentation
+3. Create the Sales Module (Refer to documentation):
+    3a. creating order
+    3b. change order status (waiting/canceled/active/invoiced)
